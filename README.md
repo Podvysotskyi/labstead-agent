@@ -17,4 +17,4 @@ cargo run -- --control-plane-url "ws://127.0.0.1:8000/ws/agent" --token "<server
 cargo fmt --all --check && cargo clippy --all-targets -- -D warnings && cargo test
 ```
 
-See the root Labstead repository (`docs/agent-protocol.md`) for the canonical Control Plane ↔ Agent wire protocol contract.
+Wire protocol message types live in `src/protocol/`.

@@ -1,4 +1,4 @@
-// Mirrors the full Labstead wire protocol contract (docs/agent-protocol.md);
+// Full Control Plane <-> Agent wire protocol types;
 // some variants are only produced or consumed by labstead-panel.
 #![allow(dead_code)]
 

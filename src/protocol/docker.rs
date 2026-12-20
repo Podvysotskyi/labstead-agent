@@ -329,7 +329,7 @@ pub struct PruneResult {
     pub space_reclaimed_bytes: u64,
 }
 
-/// Returns `true` when the container belongs to the protected Control Plane stack (`ADR-0007`).
+/// Returns `true` when the container belongs to the protected Control Plane stack.
 pub fn is_protected_control_plane(resource_type: Option<&str>) -> bool {
     matches!(resource_type, Some("control_plane"))
 }

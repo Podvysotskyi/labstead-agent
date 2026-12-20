@@ -1027,7 +1027,7 @@ async fn ensure_not_protected_control_plane(
     if is_protected_control_plane(resource_type) {
         return Err(RpcResult::err(
             ERROR_CODE_CONFLICT,
-            "Control Plane containers are protected from Stop, Kill, Recreate, and Remove (ADR-0007).",
+            "Control Plane containers are protected from Stop, Kill, Recreate, and Remove.",
         ));
     }
 

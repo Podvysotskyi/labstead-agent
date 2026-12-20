@@ -344,7 +344,7 @@ async fn execute_rpc(
         RpcCommand::Docker(docker_cmd) => docker_manager.execute(docker_cmd, out_tx.clone()).await,
         RpcCommand::Paas(_) => RpcResult::err(
             ERROR_CODE_INTERNAL_ERROR,
-            "PaaS deployment commands are implemented in Phase 5/6.",
+            "PaaS deployment commands are not yet implemented in this agent version.",
         ),
     }
 }
