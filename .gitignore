@@ -1,0 +1,16 @@
+# Rust build artifacts
+/target
+/.cargo/config.local.toml
+
+# Environment & local config
+.env
+.env.local
+.env.*.local
+*.log
+
+# OS & IDEs
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
